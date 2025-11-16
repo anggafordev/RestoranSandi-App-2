@@ -22,8 +22,8 @@ public class Main {
     public static void main(String[] args) {
         // Banner aplikasi
         System.out.println("╔════════════════════════════════════════╗");
-        System.out.println("║    SELAMAT DATANG DI APLIKASI          ║");
-        System.out.println("║       RESTORAN SANDI 2                 ║");
+        System.out.println("║       SELAMAT DATANG DI APLIKASI       ║");
+        System.out.println("║            RESTORAN SANDI 2            ║");
         System.out.println("╚════════════════════════════════════════╝");
         
         // Inisialisasi semua service layer
@@ -33,6 +33,9 @@ public class Main {
         
         // Inisialisasi UI layer dengan semua service
         RestoranUI ui = new RestoranUI(menuService, pesananService, pembayaranService);
+        
+        // Scanner untuk input
+        java.util.Scanner scanner = new java.util.Scanner(System.in);
         
         // Variable untuk kontrol loop aplikasi
         boolean running = true;
@@ -44,9 +47,7 @@ public class Main {
             
             // Baca input pilihan user
             System.out.print("Pilih menu: ");
-            String input = System.console() != null ? 
-                          System.console().readLine() : 
-                          new java.util.Scanner(System.in).nextLine();
+            String input = scanner.nextLine();
             
             try {
                 int pilihan = Integer.parseInt(input);
@@ -81,7 +82,7 @@ public class Main {
                     case 6:
                         // Keluar dari aplikasi
                         System.out.println("\n╔════════════════════════════════════════╗");
-                        System.out.println("║    Terima kasih telah menggunakan      ║");
+                        System.out.println("║     Terima kasih telah menggunakan     ║");
                         System.out.println("║      Aplikasi Restoran Sandi 2         ║");
                         System.out.println("╚════════════════════════════════════════╝");
                         running = false; // Set false untuk keluar dari loop
@@ -99,19 +100,10 @@ public class Main {
                 // Handle error lainnya
                 System.out.println("\n✗ Terjadi kesalahan: " + e.getMessage());
             }
-            
-            // Pause sebentar agar user bisa membaca output
-            if (running) {
-                System.out.println("\nTekan Enter untuk melanjutkan...");
-                try {
-                    System.in.read();
-                } catch (Exception e) {
-                    // Ignore
-                }
-            }
         }
         
         // Cleanup - tutup resource yang digunakan
+        scanner.close();
         ui.tutup();
         
         // Exit program

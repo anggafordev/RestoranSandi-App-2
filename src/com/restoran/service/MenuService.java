@@ -26,8 +26,13 @@ public class MenuService {
     private void initializeDefaultMenu() {
         daftarMenu.add(new MenuItem("Nasi Goreng", 25000, "makanan"));
         daftarMenu.add(new MenuItem("Mie Ayam", 20000, "makanan"));
+         daftarMenu.add(new MenuItem("Nasi Padang", 30000, "makanan"));
+        daftarMenu.add(new MenuItem("Soto Ayam", 22000, "makanan"));
+
         daftarMenu.add(new MenuItem("Es Teh", 5000, "minuman"));
         daftarMenu.add(new MenuItem("Jus Jeruk", 10000, "minuman"));
+        daftarMenu.add(new MenuItem("Jus Alpukat", 12000, "minuman"));
+        daftarMenu.add(new MenuItem("Kopi", 8000, "minuman"));
     }
     
     /**
