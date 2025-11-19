@@ -23,7 +23,7 @@ public class Main {
         // Banner aplikasi
         System.out.println("╔════════════════════════════════════════╗");
         System.out.println("║       SELAMAT DATANG DI APLIKASI       ║");
-        System.out.println("║            RESTORAN SANDI 2            ║");
+        System.out.println("║            RESTORAN SANDY 2            ║");
         System.out.println("╚════════════════════════════════════════╝");
         
         // Inisialisasi semua service layer
@@ -83,7 +83,7 @@ public class Main {
                         // Keluar dari aplikasi
                         System.out.println("\n╔════════════════════════════════════════╗");
                         System.out.println("║     Terima kasih telah menggunakan     ║");
-                        System.out.println("║      Aplikasi Restoran Sandi 2         ║");
+                        System.out.println("║      Aplikasi Restoran Sandy 2         ║");
                         System.out.println("╚════════════════════════════════════════╝");
                         running = false; // Set false untuk keluar dari loop
                         break;

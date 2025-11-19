@@ -36,7 +36,7 @@ public class RestoranUI {
      */
     public void tampilkanMenuUtama() {
         System.out.println("\n==========================================");
-        System.out.println("       APLIKASI RESTORAN SANDI 2");
+        System.out.println("       APLIKASI RESTORAN SANDY 2");
         System.out.println("==========================================");
         System.out.println("1. Input Menu Restoran");
         System.out.println("2. Pemesanan");
